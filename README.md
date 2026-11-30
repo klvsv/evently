@@ -35,6 +35,7 @@ Development is organized into feature branches and commits following "convention
 
 ### Project structure
 
+```text
 evently/
 ├─ COPYRIGHT.md
 ├─ README.md
@@ -46,12 +47,13 @@ evently/
 │ ├─ evently_desktop.png
 │ ├─ evently_tablet.png
 │ ├─ evently_mobile.png
+```
 
 The `brief/` folder contains the original assignment instructions and design references provided by Lexicon.
 
 ### Project status
 
-Currently in development.
+Currently in development 🥵
 
 ### License & attribution
 
