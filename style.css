@@ -169,7 +169,7 @@ https://www.youtube.com/watch?v=c13gpBrnGEw
 https://www.youtube.com/watch?v=cf-J4ffMBfo
 */
 .content-grid {
-  --padding-inline: calc(var(--spacing) * 6);
+  --padding-inline: var(--space-large);
   --content-max-width: 75rem;
   --breakout-max-width: 85rem;
 
