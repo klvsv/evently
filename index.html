@@ -163,7 +163,7 @@
         <ul>
           <li><a href="index.html" aria-current="page">Hem</a></li>
           <li><a href="#">Evenemang</a></li>
-          <li><a href="#">Kategorier</a></li>
+          <li><a href="#event-filters">Kategorier</a></li>
           <li><a href="#">Om oss</a></li>
           <li><a href="#">Kontakt</a></li>
         </ul>
@@ -171,7 +171,7 @@
 
       <div class="header-actions">
         <!-- spyglass icon -->
-        <a href="#" class="search-icon" aria-label="Sök">
+        <a href="#event-filters" class="search-icon" aria-label="Sök">
           <svg
             width="20"
             height="20"
@@ -232,18 +232,44 @@
         </div>
       </section>
 
-      Hitta rätt evenemang Sökord Kategori Alla kategorier Konsert Marknad
-      Workshop Familj Sport / Hälsa Datum Sök evenemang Populära evenemang Se
-      alla evenemang Indie Night med Nova Sun Konsert 24 maj Pustervik, Göteborg
-      Vårmarknad i Slottsskogen Marknad 25 maj Slottsskogen, Göteborg
-      Keramikkurs för nybörjare Workshop 27 maj Studio Lera, Göteborg
-      Barnteater: Den lilla sjöjungfrun Familj 31 maj Folkteatern, Göteborg
-      Morgonlöpning & frukost Sport 1 juni Slottsskogen, Göteborg Jazzkväll på
-      Vasateatern Konsert 3 juni Vasateatern, Göteborg Gratis & prisvärt Hitta
-      massor av evenemang som är gratis eller snälla mot plånboken. För alla
-      åldrar Aktiviteter för både stora och små - hitta något som passar hela
-      familjen. Nära dig Upptäck evenemang i ditt område och stöd lokala
-      arrangörer.
+      <section class="event-filters" id="event-filters">
+        <h2>Hitta rätt evenemang</h2>
+
+        <form method="get" class="event-filter-form">
+          <label for="search-word" class="form-field"
+            >Sökord
+            <input type="search" name="search-word" id="search-word" />
+          </label>
+          <label for="categories" class="form-field">
+            Kategori
+            <select name="categories" id="categories">
+              <option value="">Alla kategorier</option>
+              <option value="concert">Konsert</option>
+              <option value="market">Marknad</option>
+              <option value="workshop">Workshop</option>
+              <option value="family">Familj</option>
+              <option value="sports-health">Sport / Hälsa</option>
+            </select>
+          </label>
+          <label for="date" class="form-field"
+            >Datum
+            <input type="date" name="date" id="date" />
+          </label>
+
+          <button type="submit" class="btn-search">Sök evenemang</button>
+        </form>
+      </section>
+
+      Populära evenemang Se alla evenemang Indie Night med Nova Sun Konsert 24
+      maj Pustervik, Göteborg Vårmarknad i Slottsskogen Marknad 25 maj
+      Slottsskogen, Göteborg Keramikkurs för nybörjare Workshop 27 maj Studio
+      Lera, Göteborg Barnteater: Den lilla sjöjungfrun Familj 31 maj
+      Folkteatern, Göteborg Morgonlöpning & frukost Sport 1 juni Slottsskogen,
+      Göteborg Jazzkväll på Vasateatern Konsert 3 juni Vasateatern, Göteborg
+      Gratis & prisvärt Hitta massor av evenemang som är gratis eller snälla mot
+      plånboken. För alla åldrar Aktiviteter för både stora och små - hitta
+      något som passar hela familjen. Nära dig Upptäck evenemang i ditt område
+      och stöd lokala arrangörer.
     </main>
 
     <!-- Footer -->
