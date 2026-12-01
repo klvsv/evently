@@ -219,3 +219,40 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   white-space: nowrap;
   border: 0;
 }
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ header ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: var(--space-medium);
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xsmall);
+  font-family: var(--font-poppins);
+  font-size: var(--font-size-large);
+  font-weight: var(--font-weight-bold);
+}
+
+.site-nav {
+  display: none;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-medium);
+}
+
+.btn-create-account {
+  display: none;
+}
+
+.search-icon,
+.menu-icon {
+  color: var(--color-primary);
+}
