@@ -17,23 +17,6 @@
   <body>
     <!-- SVGs -->
 
-    <!-- heart icon -->
-    <svg
-      width="20"
-      height="20"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      aria-hidden="true"
-    >
-      <path
-        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
-      ></path>
-    </svg>
-
     <!-- ticket icon -->
     <svg
       class="m-1 text-emerald-800"
@@ -162,7 +145,7 @@
       <nav class="site-nav" aria-label="Huvudnavigation">
         <ul>
           <li><a href="index.html" aria-current="page">Hem</a></li>
-          <li><a href="#">Evenemang</a></li>
+          <li><a href="#events">Evenemang</a></li>
           <li><a href="#event-filters">Kategorier</a></li>
           <li><a href="#">Om oss</a></li>
           <li><a href="#">Kontakt</a></li>
@@ -220,7 +203,7 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#" class="btn-hero-events">Utforska evenemang</a>
+            <a href="#events" class="btn-hero-events">Utforska evenemang</a>
             <a href="#" class="btn-hero-weekend">Se helgens tips</a>
           </div>
         </div>
@@ -260,12 +243,249 @@
         </form>
       </section>
 
-      Populära evenemang Se alla evenemang Indie Night med Nova Sun Konsert 24
-      maj Pustervik, Göteborg Vårmarknad i Slottsskogen Marknad 25 maj
-      Slottsskogen, Göteborg Keramikkurs för nybörjare Workshop 27 maj Studio
-      Lera, Göteborg Barnteater: Den lilla sjöjungfrun Familj 31 maj
-      Folkteatern, Göteborg Morgonlöpning & frukost Sport 1 juni Slottsskogen,
-      Göteborg Jazzkväll på Vasateatern Konsert 3 juni Vasateatern, Göteborg
+      <section class="featured-events" id="events">
+        <div class="section-heading">
+          <h2>Populära evenemang</h2>
+          <a href="#">Se alla evenemang</a>
+        </div>
+        <div class="event-grid">
+          <article class="event-card">
+            <div class="event-card-media">
+              <img
+                src="https://picsum.photos/seed/indie/800/600"
+                alt=""
+                class="event-image"
+              />
+              <button
+                type="button"
+                class="event-heart"
+                aria-label="Spara Indie Night med Nova Sun som favorit"
+              >
+                <!-- heart icon -->
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="event-card-content">
+              <div class="event-card-info">
+                <span class="event-category">Konsert</span>
+                <time datetime="05-24">24 maj</time>
+              </div>
+              <h3 class="event-title">Indie Night med Nova Sun</h3>
+              <p class="event-location">Pustervik, Göteborg</p>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-card-media">
+              <img
+                src="https://picsum.photos/seed/spring/800/600"
+                alt=""
+                class="event-image"
+              />
+              <button
+                type="button"
+                class="event-heart"
+                aria-label="Spara Vårmarknad i Slottsskogen som favorit"
+              >
+                <!-- heart icon -->
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="event-card-content">
+              <div class="event-card-info">
+                <span class="event-category">Marknad</span>
+                <time datetime="05-25">25 maj</time>
+              </div>
+              <h3 class="event-title">Vårmarknad i Slottsskogen</h3>
+              <p class="event-location">Slottsskogen, Göteborg</p>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-card-media">
+              <img
+                src="https://picsum.photos/seed/ceramics/800/600"
+                alt=""
+                class="event-image"
+              />
+              <button
+                type="button"
+                class="event-heart"
+                aria-label="Spara Keramikkurs för nybörjare som favorit"
+              >
+                <!-- heart icon -->
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="event-card-content">
+              <div class="event-card-info">
+                <span class="event-category">Workshop</span>
+                <time datetime="05-27">27 maj</time>
+              </div>
+              <h3 class="event-title">Keramikkurs för nybörjare</h3>
+              <p class="event-location">Studio Lera, Göteborg</p>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-card-media">
+              <img
+                src="https://picsum.photos/seed/theatre/800/600"
+                alt=""
+                class="event-image"
+              />
+              <button
+                type="button"
+                class="event-heart"
+                aria-label="Spara Barnteater: Den lilla sjöjungfrun som favorit"
+              >
+                <!-- heart icon -->
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="event-card-content">
+              <div class="event-card-info">
+                <span class="event-category">Familj</span>
+                <time datetime="05-31">31 maj</time>
+              </div>
+              <h3 class="event-title">Barnteater: Den lilla sjöjungfrun</h3>
+              <p class="event-location">Folkteatern, Göteborg</p>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-card-media">
+              <img
+                src="https://picsum.photos/seed/running/800/600"
+                alt=""
+                class="event-image"
+              />
+              <button
+                type="button"
+                class="event-heart"
+                aria-label="Spara Morgonlöpning & frukost som favorit"
+              >
+                <!-- heart icon -->
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="event-card-content">
+              <div class="event-card-info">
+                <span class="event-category">Sport</span>
+                <time datetime="06-01">1 juni</time>
+              </div>
+              <h3 class="event-title">Morgonlöpning & frukost</h3>
+              <p class="event-location">Slottsskogen, Göteborg</p>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-card-media">
+              <img
+                src="https://picsum.photos/seed/jazz/800/600"
+                alt=""
+                class="event-image"
+              />
+              <button
+                type="button"
+                class="event-heart"
+                aria-label="Spara Jazzkväll på Vasateatern som favorit"
+              >
+                <!-- heart icon -->
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="event-card-content">
+              <div class="event-card-info">
+                <span class="event-category">Konsert</span>
+                <time datetime="06-03">3 juni</time>
+              </div>
+              <h3 class="event-title">Jazzkväll på Vasateatern</h3>
+              <p class="event-location">Vasateatern, Göteborg</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
       Gratis & prisvärt Hitta massor av evenemang som är gratis eller snälla mot
       plånboken. För alla åldrar Aktiviteter för både stora och små - hitta
       något som passar hela familjen. Nära dig Upptäck evenemang i ditt område
