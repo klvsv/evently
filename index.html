@@ -62,23 +62,38 @@
           </svg>
         </a>
         <a href="#" class="btn-create-account">Skapa konto</a>
-        <!-- hamburger icon -->
-        <svg
-          class="menu-icon"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <line x1="4" y1="12" x2="20" y2="12"></line>
-          <line x1="4" y1="6" x2="20" y2="6"></line>
-          <line x1="4" y1="18" x2="20" y2="18"></line>
-        </svg>
+
+        <details class="mobile-menu">
+          <summary class="menu-toggle" aria-label="Meny">
+            <!-- hamburger icon -->
+            <svg
+              class="menu-icon"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+          </summary>
+          <nav class="mobile-nav" aria-label="Mobilnavigation">
+            <ul>
+              <li><a href="index.html" aria-current="page">Hem</a></li>
+              <li><a href="#events">Evenemang</a></li>
+              <li><a href="#event-filters">Kategorier</a></li>
+              <li><a href="#about">Om oss</a></li>
+              <li><a href="#contact">Kontakt</a></li>
+              <li><a href="#" class="btn-create-account">Skapa konto</a></li>
+            </ul>
+          </nav>
+        </details>
       </div>
     </header>
 

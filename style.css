@@ -69,6 +69,16 @@
   --space-xlarge: calc(var(--spacing) * 8);
   --space-2xlarge: calc(var(--spacing) * 12);
   --space-3xlarge: calc(var(--spacing) * 16);
+
+  /* radius */
+
+  --radius-small: 0.25rem;
+  --radius-medium: 0.5rem;
+  --radius-large: 0.75rem;
+
+  /* touch target size */
+
+  --touch-target-size: 2.75rem;
 }
 
 /* ==========================================
@@ -246,13 +256,54 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   display: flex;
   align-items: center;
   gap: var(--space-medium);
-}
 
-.btn-create-account {
-  display: none;
+  > .btn-create-account {
+    display: none;
+  }
 }
 
 .search-icon,
 .menu-icon {
   color: var(--color-primary);
+}
+
+.mobile-menu {
+  position: relative;
+}
+
+.menu-toggle,
+.search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: var(--touch-target-size);
+  min-block-size: var(--touch-target-size);
+  cursor: pointer;
+}
+
+.menu-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-nav {
+  position: absolute;
+  inset-block-start: calc(100% + var(--space-xsmall));
+  inset-inline-end: 0;
+  z-index: 10;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  padding: var(--space-large);
+  inline-size: 14rem;
+}
+
+.mobile-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-medium);
+
+  a {
+    display: block;
+  }
 }
