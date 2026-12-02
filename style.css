@@ -56,6 +56,9 @@
   --color-text: var(--gray-900);
   --color-text-muted: var(--gray-600);
   --color-primary: var(--purple-600);
+  --color-on-primary: var(--white);
+  --color-primary-subtle: var(--purple-200);
+  --color-on-primary-subtle: var(--purple-800);
   --color-border: var(--gray-300);
 
   /* Spacing */
@@ -237,6 +240,57 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   border: 0;
 }
 
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ buttons n toggles ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+.btn {
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+  border-radius: var(--radius-small);
+  padding-block: var(--space-xsmall);
+  padding-inline: var(--space-large);
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.search-icon,
+.menu-icon {
+  color: var(--color-primary);
+}
+
+.mobile-menu {
+  position: relative;
+
+  @media (min-width: 64rem) {
+    display: none;
+  }
+}
+
+.menu-toggle,
+.search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: var(--touch-target-size);
+  min-block-size: var(--touch-target-size);
+  cursor: pointer;
+}
+
+.menu-toggle::-webkit-details-marker {
+  display: none;
+}
+
 /* ~~~~~~~~~~~~~~~~~~~~~~~~~~ header ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
 
 .site-header {
@@ -292,43 +346,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   }
 }
 
-.btn-create-account {
-  background-color: var(--color-primary);
-  color: var(--white);
-  font-weight: var(--font-weight-medium);
-  font-size: var(--font-size-small);
-  text-align: center;
-  border-radius: var(--radius-small);
-  padding-block: var(--space-xsmall);
-  padding-inline: var(--space-medium);
-}
-
-.search-icon,
-.menu-icon {
-  color: var(--color-primary);
-}
-
-.mobile-menu {
-  position: relative;
-
-  @media (min-width: 64rem) {
-    display: none;
-  }
-}
-
-.menu-toggle,
-.search-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-inline-size: var(--touch-target-size);
-  min-block-size: var(--touch-target-size);
-  cursor: pointer;
-}
-
-.menu-toggle::-webkit-details-marker {
-  display: none;
-}
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ mobile navigation ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
 
 .mobile-nav {
   position: absolute;
@@ -351,4 +369,41 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   a {
     display: block;
   }
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ hero ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+.hero {
+  display: grid;
+  gap: var(--space-xlarge);
+  padding-block: var(--space-xlarge);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-medium);
+
+  > p:not(.hero-tagline) {
+    color: var(--color-text-muted);
+  }
+}
+
+.hero-tagline {
+  align-self: flex-start;
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-on-primary-subtle);
+  background-color: var(--color-primary-subtle);
+
+  padding-block: var(--space-2xsmall);
+  padding-inline: var(--space-small);
+  border-radius: var(--radius-small);
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-small);
 }
