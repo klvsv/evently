@@ -65,6 +65,8 @@
   --color-on-primary-subtle: var(--purple-800);
   --color-border: var(--gray-300);
 
+  --color-primary-hover: var(--purple-800);
+
   --color-category-market: var(--emerald-100);
   --color-on-category-market: var(--emerald-800);
   --color-category-workshop: var(--orange-100);
@@ -81,6 +83,8 @@
   --color-footer-text: var(--gray-300);
   --color-footer-text-muted: var(--gray-400);
   --color-footer-heading: var(--white);
+
+  --color-shadow: var(--gray-900);
 
   /* Spacing */
   --spacing: 0.25rem;
@@ -102,7 +106,13 @@
 
   /* shadows */
 
-  --shadow-small: 0 4px 12px oklch(18.23% 0.0298 274.65 / 0.06);
+  --shadow-small: 0 4px 12px var(--color-shadow / 0.06);
+  --shadow-medium: 0 8px 24px var(--color-shadow / 0.12);
+
+  /* transitions */
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
 
   /* touch target size */
 
@@ -276,22 +286,30 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   padding-inline: var(--space-large);
   border: 1px solid transparent;
   cursor: pointer;
+
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
 }
 
 .btn-primary {
   background-color: var(--color-primary);
   color: var(--color-on-primary);
+
+  &:hover {
+    background-color: var(--color-primary-hover);
+  }
 }
 
 .btn-secondary {
   background-color: transparent;
   color: var(--color-primary);
   border-color: var(--color-primary);
-}
 
-.search-icon,
-.menu-icon {
-  color: var(--color-primary);
+  &:hover {
+    background-color: var(--color-primary-subtle);
+  }
 }
 
 .mobile-menu {
@@ -310,6 +328,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   min-inline-size: var(--touch-target-size);
   min-block-size: var(--touch-target-size);
   cursor: pointer;
+  color: var(--color-primary);
+  transition: color var(--transition-fast);
+
+  &:hover {
+    color: var(--color-primary-hover);
+  }
 }
 
 .menu-toggle::-webkit-details-marker {
@@ -350,6 +374,11 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     a {
       font-size: var(--font-size-small);
       font-weight: var(--font-weight-medium);
+      transition: color var(--transition-fast);
+
+      &:hover {
+        color: var(--color-primary);
+      }
 
       &[aria-current="page"] {
         color: var(--color-primary);
@@ -394,6 +423,13 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
   a {
     display: block;
+
+    &:not(.btn) {
+      transition: color var(--transition-fast);
+      &:hover {
+        color: var(--color-primary);
+      }
+    }
   }
 }
 
@@ -607,6 +643,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     color: var(--color-primary);
     font-size: var(--font-size-small);
     font-weight: var(--font-weight-medium);
+    transition: color var(--transition-fast);
+
+    &:hover {
+      color: var(--color-primary-hover);
+      text-decoration: underline;
+    }
   }
 }
 
@@ -630,6 +672,16 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   border: 1px solid var(--color-border);
   border-radius: var(--radius-medium);
   overflow: hidden;
+  transition:
+    transform var(--transition-normal),
+    box-shadow var(--transition-normal);
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-medium);
+    }
+  }
 }
 
 .event-card-media {
@@ -655,6 +707,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   min-inline-size: var(--touch-target-size);
   min-block-size: var(--touch-target-size);
   cursor: pointer;
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover svg {
+      fill: currentColor;
+    }
+  }
 }
 
 .event-card-content {
@@ -825,6 +883,14 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   }
 }
 
+.footer-content a {
+  transition: color var(--transition-fast);
+
+  &:hover {
+    color: var(--color-footer-heading);
+  }
+}
+
 .footer-branding {
   display: flex;
   flex-direction: column;
@@ -873,5 +939,26 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     block-size: var(--touch-target-size);
     border: 1px solid var(--color-footer-text-muted);
     border-radius: 50%;
+    transition:
+      color var(--transition-fast),
+      border-color var(--transition-fast);
+
+    &:hover {
+      color: var(--white);
+      border-color: var(--white);
+    }
+  }
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ reduced motion ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-normal: 0ms;
+  }
+
+  .event-card {
+    transform: none;
   }
 }
