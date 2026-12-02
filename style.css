@@ -153,6 +153,13 @@ p {
   text-wrap: pretty;
 }
 
+:focus-visible {
+  outline-offset: var(--space-2xsmall);
+  outline-color: var(--color-primary);
+  outline-style: solid;
+  outline-width: 2px;
+}
+
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
@@ -260,6 +267,17 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   > .btn-create-account {
     display: none;
   }
+}
+
+.btn-create-account {
+  background-color: var(--color-primary);
+  color: var(--white);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-small);
+  text-align: center;
+  border-radius: var(--radius-small);
+  padding-block: var(--space-xsmall);
+  padding-inline: var(--space-medium);
 }
 
 .search-icon,
