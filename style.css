@@ -106,8 +106,10 @@
 
   /* shadows */
 
-  --shadow-small: 0 4px 12px var(--color-shadow / 0.06);
-  --shadow-medium: 0 8px 24px var(--color-shadow / 0.12);
+  --shadow-small: 0 4px 12px
+    color-mix(in oklch, var(--color-shadow) 6%, transparent);
+  --shadow-medium: 0 8px 24px
+    color-mix(in oklch, var(--color-shadow) 12%, transparent);
 
   /* transitions */
 
@@ -958,7 +960,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     --transition-normal: 0ms;
   }
 
-  .event-card {
+  .event-card:hover {
     transform: none;
   }
 }
