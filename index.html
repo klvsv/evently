@@ -145,11 +145,16 @@
         <h2>Hitta rätt evenemang</h2>
 
         <form method="get" class="event-filter-form">
-          <label for="search-word" class="form-field"
+          <label for="search-word" class="form-field field-search"
             >Sökord
-            <input type="search" name="search-word" id="search-word" />
+            <input
+              type="search"
+              name="search-word"
+              id="search-word"
+              placeholder="Sök på t.ex. konsert, yoga..."
+            />
           </label>
-          <label for="categories" class="form-field">
+          <label for="categories" class="form-field field-category">
             Kategori
             <select name="categories" id="categories">
               <option value="">Alla kategorier</option>
@@ -160,12 +165,14 @@
               <option value="sports-health">Sport / Hälsa</option>
             </select>
           </label>
-          <label for="date" class="form-field"
+          <label for="date" class="form-field field-date"
             >Datum
             <input type="date" name="date" id="date" />
           </label>
 
-          <button type="submit" class="btn-search">Sök evenemang</button>
+          <button type="submit" class="btn btn-primary btn-search">
+            Sök evenemang
+          </button>
         </form>
       </section>
 
