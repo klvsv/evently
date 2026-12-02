@@ -25,9 +25,12 @@
   /* Brand Colors */
   --purple-100: oklch(95.6% 0.028 282);
   --purple-200: oklch(91.7% 0.049 281);
+  --purple-300: oklch(80% 0.12 282);
   --purple-400: oklch(65.382% 0.18828 279.856);
   --purple-600: oklch(51.52% 0.2801 282.26);
   --purple-800: oklch(33.8% 0.24 285);
+  --purple-900: oklch(25% 0.065 282);
+
   --indigo-100: oklch(95.6% 0.022 278);
 
   /* Neutral Colors */
@@ -36,21 +39,34 @@
   --gray-300: oklch(85.82% 0.0156 254.4);
   --gray-400: oklch(70.12% 0.019 252.3);
   --gray-600: oklch(44.51% 0.0304 257.65);
+  --gray-700: oklch(35% 0.025 274);
+  --gray-800: oklch(24% 0.025 274);
   --gray-900: oklch(18.23% 0.0298 274.65);
-  --gray-950: oklch(18.23% 0.0298 274.65);
+  --gray-950: oklch(14% 0.025 274);
+
   --white: oklch(100% 0 0);
 
   /* Utility Colors */
   --mint-50: oklch(97.5% 0.015 165);
   --mint-200: oklch(92% 0.035 165);
+  --mint-800: oklch(32% 0.045 165);
+  --mint-900: oklch(23% 0.025 165);
+
   --emerald-100: oklch(95.9% 0.04 144);
   --emerald-800: oklch(52.71% 0.1654 142.1);
+  --emerald-900: oklch(27% 0.055 144);
+
   --orange-100: oklch(96.8% 0.05 90);
   --orange-800: oklch(55% 0.14 75);
+  --orange-900: oklch(28% 0.055 75);
+
   --pink-100: oklch(94.8% 0.035 348);
   --pink-800: oklch(48.55% 0.2038 350.7);
+  --pink-900: oklch(27% 0.065 348);
+
   --blue-100: oklch(92.8% 0.05 250);
   --blue-800: oklch(45% 0.2 260);
+  --blue-900: oklch(27% 0.065 250);
 
   /* semantic color names */
 
@@ -149,7 +165,9 @@ ul {
 }
 
 html {
-  color-scheme: light;
+  color-scheme: light dark;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary) var(--color-primary-subtle);
 }
 
 /*** Global/base styles ***/
@@ -198,25 +216,6 @@ p {
   outline-color: var(--color-primary);
   outline-style: solid;
   outline-width: 2px;
-}
-
-/* Custom premium scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--gray-50);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--gray-300);
-  border-radius: 5px;
-  border: 2px solid var(--gray-50);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--purple-400);
 }
 
 /* Kevin Powell's content-grid layout pattern */
@@ -624,6 +623,11 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     font-weight: var(--font-weight-regular);
     min-inline-size: 0;
   }
+
+  input::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+  }
 }
 
 /* ~~~~~~~~~~~~~~~~~~~~~~~~~~ featured events ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
@@ -669,7 +673,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 }
 
 .event-card {
-  background-color: var(--color-background);
+  background-color: var(--color-surface);
   box-shadow: var(--shadow-small);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-medium);
@@ -949,6 +953,39 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       color: var(--white);
       border-color: var(--white);
     }
+  }
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ the dark side ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: var(--gray-900);
+    --color-surface: var(--gray-800);
+    --color-surface-accent: var(--purple-900);
+    --color-text: var(--gray-50);
+    --color-text-muted: var(--gray-300);
+    --color-primary: var(--purple-300);
+    --color-on-primary: var(--gray-950);
+    --color-primary-hover: var(--purple-200);
+    --color-primary-subtle: var(--purple-900);
+    --color-on-primary-subtle: var(--purple-200);
+    --color-border: var(--gray-700);
+    --color-surface-benefits: var(--mint-900);
+    --color-benefits-subtle: var(--mint-800);
+    --color-shadow: var(--gray-950);
+
+    --color-category-market: var(--emerald-900);
+    --color-on-category-market: var(--emerald-100);
+
+    --color-category-workshop: var(--orange-900);
+    --color-on-category-workshop: var(--orange-100);
+
+    --color-category-family: var(--pink-900);
+    --color-on-category-family: var(--pink-100);
+
+    --color-category-sports-health: var(--blue-900);
+    --color-on-category-sports-health: var(--blue-100);
   }
 }
 
