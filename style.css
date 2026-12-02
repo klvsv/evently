@@ -65,6 +65,15 @@
   --color-on-primary-subtle: var(--purple-800);
   --color-border: var(--gray-300);
 
+  --color-category-market: var(--emerald-100);
+  --color-on-category-market: var(--emerald-800);
+  --color-category-workshop: var(--orange-100);
+  --color-on-category-workshop: var(--orange-800);
+  --color-category-family: var(--pink-100);
+  --color-on-category-family: var(--pink-800);
+  --color-category-sports-health: var(--blue-100);
+  --color-on-category-sports-health: var(--blue-800);
+
   /* Spacing */
   --spacing: 0.25rem;
 
@@ -82,6 +91,10 @@
   --radius-small: 0.25rem;
   --radius-medium: 0.5rem;
   --radius-large: 0.75rem;
+
+  /* shadows */
+
+  --shadow-small: 0 4px 12px oklch(18.23% 0.0298 274.65 / 0.06);
 
   /* touch target size */
 
@@ -565,4 +578,135 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     font-weight: var(--font-weight-regular);
     min-inline-size: 0;
   }
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ featured events ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+.featured-events {
+  display: grid;
+  padding-block: var(--space-xlarge);
+  gap: var(--space-medium);
+  min-inline-size: 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: var(--space-medium);
+
+  a {
+    color: var(--color-primary);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-medium);
+  }
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-medium);
+
+  @media (min-width: 48rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 64rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.event-card {
+  background-color: var(--color-background);
+  box-shadow: var(--shadow-small);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  overflow: hidden;
+}
+
+.event-card-media {
+  position: relative;
+}
+
+.event-image {
+  inline-size: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.event-heart {
+  position: absolute;
+  inset-block-start: var(--space-xsmall);
+  inset-inline-end: var(--space-xsmall);
+  background-color: transparent;
+  border: 0;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: var(--touch-target-size);
+  min-block-size: var(--touch-target-size);
+  cursor: pointer;
+}
+
+.event-card-content {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-medium);
+  gap: var(--space-xsmall);
+}
+
+.event-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-xsmall);
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+}
+
+.event-category {
+  font-size: var(--font-size-xsmall);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  padding-block: var(--space-2xsmall);
+  padding-inline: var(--space-xsmall);
+  border-radius: var(--radius-small);
+
+  &[data-category="concert"] {
+    background-color: var(--color-primary-subtle);
+    color: var(--color-on-primary-subtle);
+  }
+
+  &[data-category="market"] {
+    background-color: var(--color-category-market);
+    color: var(--color-on-category-market);
+  }
+
+  &[data-category="workshop"] {
+    background-color: var(--color-category-workshop);
+    color: var(--color-on-category-workshop);
+  }
+
+  &[data-category="family"] {
+    background-color: var(--color-category-family);
+    color: var(--color-on-category-family);
+  }
+
+  &[data-category="sports-health"] {
+    background-color: var(--color-category-sports-health);
+    color: var(--color-on-category-sports-health);
+  }
+}
+
+.event-title {
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-bold);
+  color: inherit;
+}
+
+.event-location {
+  font-size: var(--font-size-small);
+  font-weight: inherit;
+  color: var(--color-text-muted);
 }
