@@ -257,6 +257,25 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 .site-nav {
   display: none;
+
+  @media (min-width: 64rem) {
+    display: block;
+
+    ul {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2xlarge);
+    }
+
+    a {
+      font-size: var(--font-size-small);
+      font-weight: var(--font-weight-medium);
+
+      &[aria-current="page"] {
+        color: var(--color-primary);
+      }
+    }
+  }
 }
 
 .header-actions {
@@ -266,6 +285,10 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
   > .btn-create-account {
     display: none;
+
+    @media (min-width: 64rem) {
+      display: block;
+    }
   }
 }
 
@@ -287,6 +310,10 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 .mobile-menu {
   position: relative;
+
+  @media (min-width: 64rem) {
+    display: none;
+  }
 }
 
 .menu-toggle,
