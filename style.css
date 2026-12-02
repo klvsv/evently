@@ -74,6 +74,9 @@
   --color-category-sports-health: var(--blue-100);
   --color-on-category-sports-health: var(--blue-800);
 
+  --color-surface-benefits: var(--mint-50);
+  --color-benefits-subtle: var(--mint-200);
+
   /* Spacing */
   --spacing: 0.25rem;
 
@@ -709,4 +712,80 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   font-size: var(--font-size-small);
   font-weight: inherit;
   color: var(--color-text-muted);
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ benefits ~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+.benefits {
+  background-color: var(--color-surface-benefits);
+  padding-block: var(--space-3xlarge);
+}
+
+.benefit-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2xlarge);
+
+  @media (min-width: 48rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.benefit-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-xsmall);
+
+  @media (min-width: 64rem) {
+    text-align: start;
+    align-items: center;
+    align-content: center;
+    column-gap: var(--space-medium);
+    row-gap: var(--space-2xsmall);
+
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    grid-template-areas:
+      "icon title"
+      "icon description";
+
+    .benefit-icon {
+      grid-area: icon;
+      margin-block-end: 0;
+    }
+
+    .benefit-title {
+      grid-area: title;
+    }
+
+    .benefit-description {
+      grid-area: description;
+    }
+  }
+}
+
+.benefit-icon {
+  background-color: var(--color-benefits-subtle);
+  color: var(--color-text);
+  border-radius: 50%;
+  inline-size: 3.5rem;
+  block-size: 3.5rem;
+  padding: var(--space-medium);
+  margin-block-end: var(--space-medium);
+}
+
+.benefit-title {
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-bold);
+  color: inherit;
+}
+
+.benefit-description {
+  font-size: var(--font-size-small);
+  font-weight: inherit;
+  color: var(--color-text-muted);
+  max-inline-size: 30ch;
 }
