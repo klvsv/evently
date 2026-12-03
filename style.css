@@ -308,6 +308,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   border-radius: var(--radius-small);
   padding-block: var(--space-xsmall);
   padding-inline: var(--space-large);
+  min-block-size: var(--touch-target-size);
   border: 1px solid transparent;
   cursor: pointer;
 
@@ -437,18 +438,27 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   border: 1px solid var(--color-border);
   border-radius: var(--radius-small);
   padding: var(--space-large);
-  inline-size: 14rem;
+  inline-size: 18rem;
+  max-inline-size: calc(100vw - var(--padding-inline) * 2);
 }
 
 .mobile-nav ul {
   display: flex;
   flex-direction: column;
-  gap: var(--space-medium);
+  gap: var(--space-2xsmall);
 
   a {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: var(--touch-target-size);
+
+    &.btn {
+      margin-block-start: var(--space-medium);
+    }
 
     &:not(.btn) {
+      justify-content: flex-start;
       transition: color var(--transition-fast);
       &:hover {
         color: var(--color-primary);
@@ -644,6 +654,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     padding-inline: var(--space-small);
     font-size: var(--font-size-medium);
     font-weight: var(--font-weight-regular);
+    min-block-size: var(--touch-target-size);
     min-inline-size: 0;
   }
 
