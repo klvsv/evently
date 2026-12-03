@@ -677,17 +677,30 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   display: flex;
   justify-content: space-between;
   align-items: end;
-  gap: var(--space-medium);
+  gap: var(--space-xsmall);
 
   a {
     color: var(--color-primary);
     font-size: var(--font-size-small);
     font-weight: var(--font-weight-medium);
+    white-space: nowrap;
     transition: color var(--transition-fast);
 
     &:hover {
       color: var(--color-primary-hover);
       text-decoration: underline;
+    }
+  }
+
+  @media (max-width: 22rem) {
+    gap: var(--space-2xsmall);
+
+    h2 {
+      font-size: var(--font-size-large);
+    }
+
+    a {
+      font-size: var(--font-size-xsmall);
     }
   }
 }
