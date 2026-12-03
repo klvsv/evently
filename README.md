@@ -63,13 +63,13 @@ evently/
 ├─ style.css
 ├─ favicon.svg
 ├─ images/          # optimized webp images
-├─ brief/           # school design brief and reference images
+└─ brief/           # school design brief and reference images
 
 ```
 
 ## Accessibility
 
-Following process has been used to consider accessibility in this project.
+Accessibility has been considered through the development process.
 
 - Semantic HTML, logical heading hierarchy
 - Descriptive accessible naming for icon-only controls
@@ -81,7 +81,9 @@ Following process has been used to consider accessibility in this project.
 - Reduced motion for users who `prefers-reduced-motion`
 - Responsive layouts with no fixed page width
 
-Accessibility testing has been made with WAVE plugin, DevTools Lighthouse, W3C HTML + CSS validation, Facet app, manual keyboard navigation, visual testing and Windows screen reader. The website has been tested across mobile, tablet and desktop viewports, from 300 to 1920 pixels, uin both light and dark mode.
+Accessibility testing has been made with WAVE plugin, DevTools Lighthouse, W3C HTML + CSS validation, Facet app, manual keyboard navigation, visual testing and Windows screen reader.
+
+The website has been tested across mobile, tablet and desktop viewports, from 300 to 1920 pixels, uin both light and dark mode.
 
 ## Limitations / future implementations
 
@@ -101,7 +103,7 @@ Evently is a static frontend prototype built solely with HTML and CSS.
 
 **Code**: My original contributions are licensed under the MIT license.
 
-**Design & educational materials**: This project is based on an educational project by **Lexicon**. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license.
+**Design & educational materials**: This project is based on an educational exercise by **Lexicon**. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license.
 
 See COPYRIGHT.md for details.
 
@@ -124,6 +126,8 @@ All photos used in this project are from Unsplash with the Free license. Resized
 | Theater            | https://unsplash.com/@introspectivedsgn |
 | Morning run        | https://unsplash.com/@esdesignisms      |
 | Drums              | https://unsplash.com/@othentikisra      |
+
+Unsplash licensing: https://unsplash.com/license
 
 ### Fonts
 
