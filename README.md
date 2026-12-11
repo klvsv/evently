@@ -2,7 +2,7 @@
 
 A responsive event discovery website developed as part of a frontend development course at Lexicon.
 
-![Evently – Project preview](./images/eleventy_screens.png)
+![Evently – Project preview](images/eleventy_screens.png)
 
 # Evently
 
