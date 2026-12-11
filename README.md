@@ -2,6 +2,10 @@
 
 A responsive event discovery website developed as part of a frontend development course at Lexicon.
 
+![Evently – Project preview](./images/eleventy_screens.png)
+
+# Evently
+
 ## About
 
 Evently is an educational frontend project focused on translating a provided design brief into a responsive, accessible and maintainable website using semantic HTML and modern CSS.
